@@ -8,6 +8,7 @@ todo:
 * text entry
 * tabbed widget
 * slider
+* context menu
 * 
 * 
 * optimize
