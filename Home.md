@@ -4,6 +4,7 @@ todo:
 =====
 
 * text entry
+* input dialog
 * tabbed widget
 * slider
 * context menu
