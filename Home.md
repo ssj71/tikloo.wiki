@@ -11,6 +11,7 @@ todo:
 * file selector
 * 
 * optimize
+* document
 
 layers
 ======
