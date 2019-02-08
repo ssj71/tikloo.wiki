@@ -21,3 +21,8 @@ layers
 * some layers will ignore events (layer 0)
 * widgets will change layers (tabs,tips), usually (always?) from N to 0 or back
 * must always use `tk_changelayer` for this
+
+dep
+====
+* libcairo2-dev
+* libharfbuzz-dev
