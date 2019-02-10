@@ -3,13 +3,11 @@ Welcome to the tikloo wiki! There's nothing here for you. Sorry.
 todo:
 =====
 
-* text entry
-* input dialog
 * tabbed widget
-* slider
+* scroll bar
 * context menu
 * file selector
-* 
+* combo/spinbox
 * optimize
 * document
 
